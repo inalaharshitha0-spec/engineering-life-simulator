@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engineering Life Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎓 Engineering Life Simulator</h1>
+        <p>Welcome to the crazy world of engineering! 😂</p>
+        
+        <p>బీటెక్ లైఫ్ అంటే మామూలుగా ఉండదు! 😂</p>
+    </header>
+    <h3>🕒 Current Time: <span id="clock">Loading...</span></h3>
+    <div class="quote-box">
+    <h3>💡 Student Quote of the Day</h3>
+    <p id="quote">Loading quote...</p>
+</div>
+    <section>
+    <h2>🌙 Website Theme</h2>
+    <button onclick="toggleDarkMode()">🌙 Dark Mode / Light Mode</button>
+</section>
+    <section>
+    <h2>🎵 Background Music</h2>
+    <button onclick="startMusic()">▶️ Play Music</button>
+    <button onclick="stopMusic()">⏹️ Stop Music</button>
+</section>
+<section class="quiz">
+    <h2>😂 Who Are You in College?</h2>
+    <p>Answer 5 questions and discover your Engineering personality!</p>
+
+    <button onclick="playSound(); startQuiz()">🎯 Start Personality Quiz</button>
+
+    <div id="quizArea"></div>
+</section>
+    <main>
+        <h2>Choose Your Situation 👇</h2>
+<section class="attendance">
+    <h2>😂 Attendance Fighter</h2>
+    <p>How do you survive attendance shortage?</p>
+
+    <button onclick="playSound(); attendanceFight('boy')">👦 Boys Mode</button>
+
+    <button onclick="playSound(); attendanceFight('girl')">👧 Girls Mode</button>
+
+    <div id="attendanceResult"></div>
+</section>
+        <div class="buttons">
+            <button onclick="generate('exam')">📚 Internal Exams</button>
+            <button onclick="generate('semester')">📝 Semester Exams</button>
+            <button onclick="generate('record')">📖 Lab Records</button>
+            <button onclick="generate('viva')">🎤 Viva</button>
+            <button onclick="generate('attendance')">📊 Attendance</button>
+            <button onclick="generate('assignment')">📑 Assignments</button>
+            <button onclick="generate('project')">👥 Group Projects</button>
+            <button onclick="generate('college')">🏫 College Life</button>
+        </div>
+
+        <div class="result">
+            <h2 id="title">😂 Ready for Reality?</h2>
+            <p id="dialogue">ఒక category select చెయ్ మామా!</p>
+
+            <button onclick="randomDialogue()">🔄 Try Again</button>
+
+<button onclick="copyDialogue()">📋 Copy</button>
+
+<button onclick="addFavourite()">❤️ Favourite</button>
+        </div>
+
+        <div class="favourites">
+    <h2>❤️ My Favourite Dialogues</h2>
+    <div id="favouriteList">
+        No favourites yet!
+    </div>
+</div> 
+<button class="surprise" onclick="surpriseMe()">
+            🎲 SURPRISE ME!
+        </button>
+        <section class="viva-box">
+    <h2>😰 Viva Panic Generator</h2>
+
+    <p>Ready for your next viva question?</p>
+
+    <button onclick="playSound(); vivaPanic()">
+        Generate Viva Situation 🎲
+    </button>
+
+    <h3 id="vivaResult">
+        Your viva nightmare is waiting!
+    </h3>
+</section>
+<h2>📝 Exam Hall Simulator</h2>
+<button onclick="playSound(); exam()">Start Exam</button>
+<p id="examResult"></p>
+<h2>🍕 Canteen Simulator</h2>
+<button onclick="playSound(); canteen()">Generate Situation</button>
+<p id="canteenResult"></p>
+<h2>🎭 Student Mood Generator</h2>
+<button onclick="playSound(); mood()">Check My Mood</button>
+<p id="moodResult"></p>
+ 
+   </main>
+
+    <script src="script.js"></script>
+    <section>
+    <h2>🎮 Number Guessing Game</h2>
+    <p>Guess a number between 1 and 10!</p>
+
+    <input type="number" id="guess" placeholder="Enter your guess">
+
+    <button onclick="playSound(); guessNumber()">Guess</button>
+
+    <p id="gameResult"></p>
+    <p>🏆 Your Score: <span id="score">0</span></p>
+</section>
+<section>
+    <h2>📱 Student Profile Card</h2>
+
+    <input type="text" id="studentName" placeholder="Enter your name">
+
+    <input type="text" id="branch" placeholder="Enter your branch">
+
+    <input type="text" id="college" placeholder="Enter college name">
+
+    <input type="text" id="year" placeholder="Enter your year">
+
+    <button onclick="createProfile()">Create Profile</button>
+
+    <div id="profileResult"></div>
+</section>
+<button onclick="playSound(); location.reload()">🔄 Reset Project</button>
+<button onclick="shareWebsite()">📲 Share Website</button>
+    <footer>
+    <p>Made with ❤️ by an Engineering Student</p>
+    <p>© 2026 Engineering Life Simulator</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

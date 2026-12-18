@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    text-align: center;
+    padding: 15px;
+    margin: 0;
+}
+
+header {
+    padding: 25px 10px;
+}
+
+header h1 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+main {
+    max-width: 600px;
+    margin: auto;
+}
+
+main h2 {
+    margin: 20px 0;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+button {
+    border: none;
+    padding: 15px 8px;
+    border-radius: 12px;
+    background: white;
+    color: #29235c;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.result {
+    background: white;
+    color: #29235c;
+    margin-top: 25px;
+    padding: 25px 15px;
+    border-radius: 18px;
+}
+
+.result p {
+    font-size: 19px;
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+.result button {
+    background: #ffcc00;
+    margin: 5px;
+}
+
+.surprise {
+    background: #ffcc00;
+    margin-top: 20px;
+    width: 100%;
+    padding: 18px;
+    font-size: 17px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4ff;
+    text-align: center;
+    padding: 15px;
+}
+
+h2 {
+    color: #5b21b6;
+}
+
+button {
+    background: linear-gradient(45deg, #7c3aed, #2563eb);
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+p {
+    color: #333;
+    font-size: 16px;
+}
+section {
+    background: white;
+    padding: 20px;
+    margin: 20px 5px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #ccc;
+}
+header {
+    background: #7c3aed;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+header p {
+    color: white;
+}
+section {
+    background: white;
+    padding: 22px;
+    margin: 20px 5px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+section:active {
+    transform: scale(0.97);
+}
+header h1 {
+    color: white;
+    text-shadow: 2px 3px 8px #222;
+    font-size: 26px;
+}
+
+header {
+    background: linear-gradient(45deg, #4f46e5, #9333ea);
+    padding: 25px 15px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+section {
+    animation: appear 0.6s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}footer {
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 14px;
+    text-shadow: 1px 1px 3px #222;
+}header h1 {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px white;
+    }
+    to {
+        text-shadow: 0 0 20px yellow;
+    }
+}* {
+    box-sizing: border-box;
+}
+
+button {
+    max-width: 100%;
+    cursor: pointer;
+}
+
+section {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+.dark-mode section {
+    background: #292929;
+    color: white;
+}
+
+.dark-mode button {
+    background: linear-gradient(45deg, #333, #555);
+    color: white;
+}
